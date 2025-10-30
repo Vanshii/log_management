@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  cassandra:
+    image: cassandra:4.1
+    container_name: cassandra-demo
+    environment:
+      - CASSANDRA_CLUSTER_NAME=demo-cluster
+      - CASSANDRA_DC=dc1
+    ports:
+      - "9042:9042"
+    volumes:
+      - cassandra-data:/var/lib/cassandra
+
+volumes:
+  cassandra-data:

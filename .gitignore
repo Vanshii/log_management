@@ -1,0 +1,69 @@
+# -------------------------------
+# Python
+# -------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+*.env
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------------
+# Docker
+# -------------------------------
+# Ignore local Cassandra volumes or container data
+data/
+docker-data/
+*.pid
+*.sock
+
+# Docker Compose logs / temp files
+*.log
+*.tmp
+
+# -------------------------------
+# Cache and temporary
+# -------------------------------
+*.cache/
+*.bak
+*.tmp
+*.old
+*.orig
+
+# -------------------------------
+# Project specific
+# -------------------------------
+# Fake data or generated logs
+generated_logs/
+logs/
+*.csv
+*.json
+
+# -------------------------------
+# Jupyter / Notebook (if any)
+# -------------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# -------------------------------
+# VSCode history / backups
+# -------------------------------
+.history/
+*.code-workspace
